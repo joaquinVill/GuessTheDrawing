@@ -6,7 +6,28 @@ DoodleLens is the COSC 581 Project 4 Variant A drawing exhibit. Draw a sketch on
 
 Use a native Apple silicon macOS environment with CPython 3.12.14 and Node.js 26.13.0 with npm 11.20.0. This is the reference environment for these instructions. Training was measured on an Apple M5 with 24 GB unified memory using MPS. The demo and the published main-model evaluation use CPU. The training and evaluation scripts assume a POSIX shell and filesystem.
 
-The initial setup needs internet access for package downloads. Run it from the extracted repository root.
+### From the submission ZIP
+
+Extract the ZIP and open the extracted project root. The ZIP should include both full trained checkpoints. Git LFS is only needed for the Git clone route.
+
+When preparing the submission ZIP, use a local checkout with the full checkpoints and exclude `.git/`, installed dependencies and generated outputs. GitHub's default **Download ZIP** may include only the scratch checkpoint's LFS pointer.
+
+### From a Git clone
+
+If using Homebrew, install Git LFS with `brew install git-lfs`, then run `git lfs install` before cloning. From the cloned repository root, run `git lfs pull` while online to fetch the scratch checkpoint.
+
+### Verify the checkpoints and install dependencies
+
+From the project root, verify that both full checkpoints are present. Both paths should report `OK`.
+
+```sh
+shasum -a 256 -c <<'EOF'
+fb57b3fe9898537eb69a9dd95625467c5ba4a09d75dfad3c7ffe11398b7eea95  brain/artifacts/runs/scratch-50/best.pt
+83d52c108a06efa58034dd27d18e704951eaa4031bfea8076597c3fde28fbf76  pretrained-brain/artifacts/runs/transfer-50/best.pt
+EOF
+```
+
+Install the Python and Node dependencies from the same directory. The initial package downloads need internet access.
 
 ```sh
 python3.12 -m venv .venv
