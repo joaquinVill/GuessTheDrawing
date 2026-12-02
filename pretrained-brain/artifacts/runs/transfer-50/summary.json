@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "completed_epochs": 30,
+  "best_epoch": 30,
+  "best_validation_loss": 0.6005405124425888,
+  "elapsed_seconds_this_process": 25378.225148083176,
+  "elapsed_seconds_completed_epochs": 25378.114900832996,
+  "smoke": false,
+  "epoch_limit": 30,
+  "patience": 5,
+  "max_hours_this_process": 12.0
+}

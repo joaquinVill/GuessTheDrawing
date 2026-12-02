@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "best_epoch": 5,
+  "best_validation_loss": 1.282497148513794,
+  "best_validation_accuracy": 0.686,
+  "elapsed_seconds": 184.9203265420001
+}

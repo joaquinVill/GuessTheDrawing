@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "samples": 50000,
+  "top1_accuracy": 0.72724,
+  "top5_accuracy": 0.91828,
+  "cross_entropy": 1.142914140625,
+  "checkpoint_sha256": "bd757abf344b34fb93e8e88f9f7228d8ca316ac83f6944dce9b3424ccbb1aba3",
+  "dataset_manifest_sha256": "bf26e4e4bdfe36228eb22dd1ff4f65f4d5dee3721ffae84c23afa6b45cbb4256",
+  "device": "mps",
+  "shared_evaluation_seconds": 107.06871004199638,
+  "evaluation_setup_seconds": 0.3084443330008071,
+  "shared_head_count": 6
+}

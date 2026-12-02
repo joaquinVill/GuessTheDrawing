@@ -1,0 +1,31 @@
+trial_id,target,prediction,confidence_percent,top1_correct,top5_correct,prediction_provenance
+P01-01,moon,moon,81.96,1,1,completed form
+P01-02,bathtub,bathtub,100,1,1,completed form
+P01-03,ambulance,ambulance,99.93,1,1,completed form
+P01-04,car,car,99.96,1,1,completed form
+P01-05,cake,cake,100,1,1,completed form
+P01-06,butterfly,butterfly,100,1,1,completed form
+P01-07,bear,bear,71.5,1,1,completed form
+P01-08,basketball,basketball,99.96,1,1,completed form
+P01-09,hammer,hammer,99.99,1,1,completed form
+P01-10,banana,banana,60.81,1,1,completed form
+P02-01,ice cream,ice cream,100,1,1,evaluator confirmation
+P02-02,dog,dog,99.42,1,1,evaluator confirmation
+P02-03,ant,ant,99.89,1,1,evaluator confirmation
+P02-04,sun,sun,99.91,1,1,evaluator confirmation
+P02-05,umbrella,umbrella,100,1,1,evaluator confirmation
+P02-06,book,book,96.86,1,1,evaluator confirmation
+P02-07,scissors,scissors,99.97,1,1,evaluator confirmation
+P02-08,flower,flower,99.99,1,1,evaluator confirmation
+P02-09,house,house,100,1,1,evaluator confirmation
+P02-10,star,star,99.99,1,1,evaluator confirmation
+P03-01,pizza,pizza,55.74,1,1,completed form
+P03-02,clock,clock,99.97,1,1,completed form
+P03-03,cat,cat,94.36,1,1,completed form
+P03-04,elephant,elephant,99.45,1,1,completed form
+P03-05,face,face,100,1,1,completed form
+P03-06,mountain,mountain,93.15,1,1,completed form
+P03-07,tree,tree,100,1,1,completed form
+P03-08,guitar,guitar,99.82,1,1,completed form
+P03-09,carrot,carrot,96.17,1,1,completed form
+P03-10,rabbit,rabbit,91.52,1,1,completed form
